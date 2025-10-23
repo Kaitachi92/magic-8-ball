@@ -1,0 +1,55 @@
+{
+    "name": "Magic 8-Ball Cósmico - Oráculo Digital",
+    "short_name": "Magic 8-Ball",
+    "description": "O oráculo digital mais inteligente! Magic 8-Ball com IA mística, diário astral e compartilhamento de profecias.",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#0d1421",
+    "theme_color": "#1e3a8a",
+    "orientation": "portrait-primary",
+    "scope": "./",
+    "lang": "pt-BR",
+    "categories": ["entertainment", "utilities", "lifestyle"],
+    "icons": [
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23000'/><circle cx='50' cy='30' r='12' fill='%23fff'/><text x='50' y='37' text-anchor='middle' font-family='Arial' font-size='14' font-weight='bold' fill='%23000'>8</text><polygon points='30,65 70,65 50,85' fill='%231e3a8a' opacity='0.8'/></svg>",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Nova Consulta",
+            "short_name": "Consultar",
+            "description": "Faça uma nova consulta ao oráculo",
+            "url": "./?action=new",
+            "icons": [
+                {
+                    "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔮</text></svg>",
+                    "sizes": "96x96"
+                }
+            ]
+        },
+        {
+            "name": "Histórico",
+            "short_name": "Diário",
+            "description": "Ver diário astral de consultas",
+            "url": "./?action=history",
+            "icons": [
+                {
+                    "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>",
+                    "sizes": "96x96"
+                }
+            ]
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600'><rect width='400' height='600' fill='%230d1421'/><circle cx='200' cy='300' r='100' fill='%23000'/><text x='200' y='320' text-anchor='middle' font-family='Arial' font-size='24' fill='%23fff'>Magic 8-Ball</text></svg>",
+            "sizes": "400x600",
+            "type": "image/svg+xml",
+            "form_factor": "narrow"
+        }
+    ]
+}

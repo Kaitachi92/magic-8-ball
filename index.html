@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta tags básicas -->
+    <title>Magic 8-Ball - Decidir por Mim! | Oráculo Cósmico</title>
+    <meta name="description" content="Consulte o Magic 8-Ball místico para suas decisões! Oráculo inteligente com viés cósmico, histórico astral e compartilhamento de profecias. Deixe o universo decidir por você!">
+    <meta name="keywords" content="magic 8-ball, oráculo, decisões, mística, profecia, bola mágica, consulta astral">
+    <meta name="author" content="Magic 8-Ball Cósmico">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="🔮 Magic 8-Ball Cósmico - O Oráculo que Decide por Você!">
+    <meta property="og:description" content="Consulte as forças universais! Magic 8-Ball inteligente com sistema de viés místico, diário astral e compartilhamento épico de profecias.">
+    <meta property="og:image" content="">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="">
+    <meta property="twitter:title" content="🔮 Magic 8-Ball Cósmico - Oráculo Inteligente">
+    <meta property="twitter:description" content="Deixe o universo decidir! Magic 8-Ball com IA mística, histórico de consultas e compartilhamento viral de profecias.">
+    <meta property="twitter:image" content="">
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#1e3a8a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Magic 8-Ball">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔮</text></svg>">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="container">
+        <!-- Campo de pergunta no topo -->
+        <div class="question-section">
+            <input type="text" id="question" class="question-input" placeholder="Devo levar o guarda-chuva hoje?" maxlength="200">
+        </div>
+
+        <!-- Magic 8-Ball Central -->
+        <div class="magic-ball-container">
+            <div class="magic-ball" id="magicBall">
+                <div class="ball-number">8</div>
+                <div class="ball-window">
+                    <div class="answer-display" id="answerDisplay">
+                        <div class="answer-text" id="answerText"></div>
+                        <div class="answer-reason" id="answerReason"></div>
+                    </div>
+                </div>
+                <div class="ball-highlight"></div>
+                <div class="ball-shadow"></div>
+            </div>
+        </div>
+
+        <!-- Opções abaixo da bola -->
+        <div class="options-section">
+            <div class="option-input-container">
+                <input type="text" id="optionA" class="option-input option-left" placeholder="Sim, leve" maxlength="50">
+                <input type="text" id="optionB" class="option-input option-right" placeholder="Não, deixe" maxlength="50">
+            </div>
+        </div>
+
+        <!-- Botão de decisão -->
+        <div class="decision-section">
+            <button id="decideBtn" class="decide-button">
+                <span class="btn-text">DECIDIR POR MIM!</span>
+                <span class="btn-loader" style="display: none;">Consultando as forças...</span>
+            </button>
+        </div>
+
+        <!-- Resultado -->
+        <div id="resultSection" class="result-section" style="display: none;">
+            <div class="result-info">
+                <div id="biasDetected" class="bias-info"></div>
+                <div class="result-actions">
+                    <button id="shareBtn" class="share-prophecy-btn" style="display: none;" title="Compartilhar Profecia">
+                        <span class="share-icon">📤</span>
+                        <span class="share-text">Compartilhar Profecia</span>
+                    </button>
+                    <button id="newDecisionBtn" class="new-decision-btn">Nova Consulta</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Diário Astral de Consultas -->
+        <div class="astral-diary-section">
+            <div class="diary-header">
+                <h3>📜 Diário Astral de Consultas</h3>
+                <div class="diary-controls">
+                    <button id="toggleDiary" class="toggle-diary-btn">
+                        <span class="diary-icon">👁️</span>
+                        <span class="diary-text">Revelar Histórico</span>
+                    </button>
+                    <button id="clearHistory" class="clear-history-btn" style="display: none;">
+                        <span>🗑️ Purificar</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div id="diaryPanel" class="diary-panel" style="display: none;">
+                <div class="diary-content">
+                    <div id="historyList" class="history-list">
+                        <div class="empty-history">
+                            <div class="empty-icon">🔮</div>
+                            <p>Nenhuma consulta registrada nos anais astrais...</p>
+                            <p class="empty-subtitle">Faça sua primeira consulta para começar o registro místico!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="mystic-text">✨ As respostas estão nas estrelas ✨</div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
